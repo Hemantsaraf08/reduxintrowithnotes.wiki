@@ -12,4 +12,4 @@ Our component can't directly change the state of our store, it does this by disp
 ### Dispatch
 It is present with component, it helps ACTION REACH REDUCER
 ### Reducer
-These are pure functions, i.e. don't pollute their scope (no async tasks) and do changes immutably 
+These are pure functions, i.e. don't pollute their scope (no async tasks) and do changes immutably. They consume ACTIONS and based on TYPE of action they make changes in store
